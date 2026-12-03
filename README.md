@@ -2,7 +2,10 @@
 
 # AIM:
 To develop the Online Ticket Reservation System using Star UML tool.
-
+# Name:
+Rasiga S
+# Regno:
+212225220081
 # PROBLEM STATEMENT:
 # Step 1: Problem Identification
 Manual railway operations such as ticket booking, train scheduling, and passenger management are slow and error-prone. The system aims to automate these processes for efficiency and accuracy.
@@ -40,6 +43,9 @@ Create database tables for Trains, Passengers, Tickets, and Schedules.
 
 
 # PACKAGE DIAGRAM:
+
+<img width="801" height="522" alt="image" src="https://github.com/user-attachments/assets/883d587e-11b3-4b34-a022-29deec0f2793" />
+
 
 # RESULT:
  Thus the project to develop e-ticketing system was developed using Star UML Software.
